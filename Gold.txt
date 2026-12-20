@@ -1,0 +1,20 @@
+JW1101;Public Gold;9;jewellery;3600.00
+JW1102;Makmur;22;jewellery;8500.00
+JW1103;KAB;18;jewellery;6200.00
+JW1104;Public Gold;24;jewellery;12000.00
+JW1105;Makmur;14;jewellery;4800.00
+GB3401;Public Gold;24;gold bar;25000.00
+GB3402;KAB;24;gold bar;50000.00
+GB3403;Makmur;22;gold bar;18000.00
+GB3404;Public Gold;24;gold bar;100000.00
+GB3405;KAB;18;gold bar;15000.00
+DN2001;Public Gold;22;dinar;2200.00
+DN2002;Makmur;24;dinar;3800.00
+DN2003;KAB;22;dinar;2100.00
+DN2004;Public Gold;24;dinar;4500.00
+DN2005;Makmur;22;dinar;2300.00
+JW1106;KAB;9;jewellery;3100.00
+GB3406;Makmur;24;gold bar;75000.00
+DN2006;KAB;24;dinar;4000.00
+JW1107;Public Gold;18;jewellery;5500.00
+GB3407;Public Gold;22;gold bar;20000.00
